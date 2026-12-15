@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/wavant-park/sw.js', { scope: '/wavant-park/' })})}
